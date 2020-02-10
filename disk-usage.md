@@ -1,0 +1,1 @@
+disk usage for AnnChain about 1.6GB/hour （500 tps , contract tx）
